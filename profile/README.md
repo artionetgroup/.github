@@ -1,6 +1,6 @@
 <div align="center">
 
-# Artionet Group
+# Artionet.Group
 
 **Swiss software for public administrations and premium websites.**
 
