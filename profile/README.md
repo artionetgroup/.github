@@ -35,7 +35,7 @@ We publish the building blocks we think are useful beyond our own projects.
 
 | Project | Description |
 |---|---|
-| *Coming soon* | A .NET client for the TWINT Merchant API (.NET Framework 4.8 and .NET 10). |
+| [twint-dotnet](https://github.com/artionetgroup/twint-dotnet) | .NET client for the TWINT Merchant API: payments, Express Checkout, refunds (.NET Framework 4.8 and .NET 10). Preview. |
 
 Contributions, issues and ideas are welcome.
 
