@@ -9,7 +9,7 @@ Please **do not open a public issue** for a security problem.
 Report it privately instead, by either:
 
 - using **"Report a vulnerability"** in the *Security* tab of the affected repository (GitHub private vulnerability reporting), or
-- writing to **info@artionet.group** with the subject "Security".
+- writing to **support@artionet.com** with the subject "Security".
 
 Please include what you found, how to reproduce it, and the impact you expect. We will:
 
